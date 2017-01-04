@@ -7,6 +7,7 @@ If one
 - wants to have the ability to revert to **backuped/older releases** of Syncthing  
 - wants to get always the **most recent release** of Syncthing without waiting for an **update / the need of upgrading** the firmware of NAS4Free   
 - wants a **daily scheduling agent**  
+
 than this extensions can be still used.
 
 **DESCRIPTION**

@@ -1,5 +1,5 @@
 
-### Welcome to the nas4free-syncthing wiki!
+### Welcome to the nas4free-syncthing Wiki!
 
 Plain Syncthing is included in NAS4Free since release 10.2.0.2.1967 so one can use it out of the box. 
 If one 

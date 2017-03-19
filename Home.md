@@ -44,7 +44,7 @@ This extension is provided AS-IS, I'm NOT responsible for any data loss or damag
 **VERSION HISTORY**
 
 **Version 0.2.2** - 2017.03.19  
-C: made extension PHP 7.1 aware
+C: made extension PHP 7.1 aware  
 F: for switch System Startup in Maintenance > Daily Schedule  
 
 **Version 0.2.1** - 2017.02.10  

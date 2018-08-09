@@ -28,7 +28,7 @@ The extension
 
 Prior to the installation perform a backup of the NAS4Free configuration via SYSTEM | BACKUP/RESTORE | Download configuration.
 
-This extension can be easily installed with the [OneButtonInstaller](http://forums.nas4free.org/viewtopic.php?f=71&t=11189#p69900).
+This extension can be easily installed with the [OneButtonInstaller](https://www.xigmanas.com/forums/viewtopic.php?f=71&t=11189#p69900).
 
 **TRANSLATIONS**
 
